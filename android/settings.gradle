@@ -1,0 +1,16 @@
+pluginManagement { includeBuild("../frontend/rn/node_modules/@react-native/gradle-plugin") }
+plugins { id("com.facebook.react.settings") }
+
+// RN 工程在 frontend/rn，不是本工程的父目录，所以 autolink 的默认路径必须显式覆盖
+extensions.configure(com.facebook.react.ReactSettingsExtension) { ex ->
+    def rnDir = settings.layout.rootDirectory.dir("../frontend/rn")
+    ex.autolinkLibrariesFromCommand(
+        ["npx", "@react-native-community/cli", "config"],
+        rnDir.asFile,
+        rnDir.files("package-lock.json", "package.json", "yarn.lock", "react-native.config.js"),
+    )
+}
+
+rootProject.name = 'Gulu'
+include ':app'
+includeBuild('../frontend/rn/node_modules/@react-native/gradle-plugin')

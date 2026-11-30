@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/gulu_gutter"
+        android:paddingTop="40dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="呼噜"
+                android:textColor="@color/gulu_text"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:letterSpacing="0.06"
+                android:text="我在这儿，慢慢说"
+                android:textColor="@color/gulu_text_secondary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/state_pill"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:background="@drawable/bg_pill"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="7dp"
+            android:textColor="@color/gulu_primary_dark"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/empty_state"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/seal"
+            android:layout_width="@dimen/gulu_seal_size"
+            android:layout_height="@dimen/gulu_seal_size"
+            android:background="@drawable/bg_card"
+            android:contentDescription="@string/seal_desc"
+            android:scaleType="centerCrop"
+            android:src="@drawable/gulu_seal" />
+
+        <TextView
+            android:id="@+id/empty_hint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:gravity="center"
+            android:textColor="@color/gulu_text_secondary"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/chat_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        android:paddingBottom="8dp"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:id="@+id/message_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/gulu_gutter"
+            android:paddingTop="18dp" />
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/gulu_gutter"
+        android:paddingBottom="22dp">
+
+        <LinearLayout
+            android:id="@+id/status_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/mini_seal"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="@drawable/bg_avatar"
+                android:contentDescription="@string/seal_desc"
+                android:scaleType="centerCrop"
+                android:src="@drawable/gulu_seal" />
+
+            <TextView
+                android:id="@+id/status_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:textColor="@color/gulu_text_secondary"
+                android:textSize="13sp" />
+
+            <LinearLayout
+                android:id="@+id/voice_bars"
+                android:layout_width="wrap_content"
+                android:layout_height="20dp"
+                android:layout_marginStart="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <View
+                    android:id="@+id/bar1"
+                    android:layout_width="3dp"
+                    android:layout_height="7dp"
+                    android:layout_marginEnd="3dp"
+                    android:background="@drawable/bg_voice_bar" />
+
+                <View
+                    android:id="@+id/bar2"
+                    android:layout_width="3dp"
+                    android:layout_height="7dp"
+                    android:layout_marginEnd="3dp"
+                    android:background="@drawable/bg_voice_bar" />
+
+                <View
+                    android:id="@+id/bar3"
+                    android:layout_width="3dp"
+                    android:layout_height="7dp"
+                    android:layout_marginEnd="3dp"
+                    android:background="@drawable/bg_voice_bar" />
+
+                <View
+                    android:id="@+id/bar4"
+                    android:layout_width="3dp"
+                    android:layout_height="7dp"
+                    android:background="@drawable/bg_voice_bar" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/input_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/chat_input"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_input"
+                android:gravity="center_vertical"
+                android:hint="@string/chat_input_hint"
+                android:imeOptions="actionSend"
+                android:importantForAutofill="no"
+                android:includeFontPadding="false"
+                android:inputType="text"
+                android:maxLines="1"
+                android:paddingHorizontal="18dp"
+                android:singleLine="true"
+                android:textColor="@color/gulu_text"
+                android:textColorHint="@color/gulu_text_secondary"
+                android:textSize="14sp" />
+
+            <ImageView
+                android:id="@+id/send_button"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
+                android:layout_marginStart="10dp"
+                android:background="@drawable/bg_button_primary"
+                android:clickable="true"
+                android:contentDescription="@string/chat_send_desc"
+                android:focusable="true"
+                android:padding="11dp"
+                android:src="@drawable/ic_send" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/primary_action"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/gulu_button_height"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_button_primary"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:textColor="@color/gulu_card"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

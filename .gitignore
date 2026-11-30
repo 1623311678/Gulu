@@ -1,0 +1,16 @@
+.DS_Store
+node_modules/
+build/
+.gradle/
+*.iml
+.idea/
+local.properties
+
+# Android/CMake 构建产物
+.cxx/
+
+# iOS
+ios/build/
+ios/Pods/
+xcuserdata/
+*.xcuserstate

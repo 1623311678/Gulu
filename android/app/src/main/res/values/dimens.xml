@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="gulu_gutter">24dp</dimen>
+    <dimen name="gulu_card_radius">28dp</dimen>
+    <dimen name="gulu_button_height">56dp</dimen>
+    <dimen name="gulu_tab_height">64dp</dimen>
+    <dimen name="tab_bar_height">88dp</dimen>
+    <dimen name="gulu_seal_size">200dp</dimen>
+</resources>

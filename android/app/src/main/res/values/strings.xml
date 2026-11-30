@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">呼噜</string>
+    <string name="seal_desc">小呼噜</string>
+
+    <string name="tab_night">夜话</string>
+    <string name="tab_companion">长伴</string>
+    <string name="tab_theater">剧场</string>
+    <string name="tab_mine">我的</string>
+
+    <string name="chat_input_hint">不想说话，也可以打字</string>
+    <string name="chat_send_desc">发送</string>
+    <string name="chat_input_busy">等呼噜说完这句，再说下一句</string>
+</resources>

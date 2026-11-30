@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 治愈风：奶油米白底 + 低饱和灰蓝，避免高对比与纯黑 -->
+    <color name="gulu_bg">#FAF7F2</color>
+    <color name="gulu_bg_deep">#F1ECE3</color>
+    <color name="gulu_card">#FFFDFA</color>
+
+    <color name="gulu_primary">#7C9EA8</color>
+    <color name="gulu_primary_light">#AFC6CC</color>
+    <color name="gulu_primary_pale">#E4EDEF</color>
+    <color name="gulu_primary_dark">#5E818C</color>
+
+    <color name="gulu_text">#3F4E56</color>
+    <color name="gulu_text_secondary">#8C9AA2</color>
+    <color name="gulu_divider">#EAE4DB</color>
+</resources>
